@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order &amp; Customize — Celestial Creates by Nisarg | Rajkot</title>
+  <meta name="description" content="Order ready-made 3D art pieces or fill out the customization form for Celestial Creates (Nisarg) in Rajkot, Gujarat." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Celestial Creates</span>
+        <span class="brand-subtitle">By Nisarg • Rajkot, Gujarat</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Gallery &amp; Order</a>
+        <a href="contact.html" class="active">Customize / Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Orders &amp; Custom Requests</span>
+        <h1>Order Here or <span class="serif-italic">Customize</span> Your Piece</h1>
+        <p style="max-width: 670px;">
+          Order directly from our collection or fill out the form below for a custom size, color, or idea. You can also DM <strong>@celestial.creates</strong> on Instagram.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <!-- Interactive Order & Customization Form -->
+        <div class="card">
+          <h2>Order / Customization Form</h2>
+          <p style="margin-bottom: 1.35rem;">Tell Nisarg what you want to order or customize—color, size, finish, or gift notes.</p>
+
+          <div id="prefillNotice" class="highlight-banner" style="display: none;"></div>
+
+          <form id="commissionForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g., Aarav Patel" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email, Phone, or Instagram Handle</label>
+              <input type="text" id="email" name="email" placeholder="e.g., you@example.com or @your_handle" required />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Request Type</label>
+              <select id="service" name="service" required>
+                <option value="">Select an option...</option>
+                <option value="Order Ready Piece">Order Ready Piece (Current Collection)</option>
+                <option value="Custom Piece Request">Custom Piece Request (Color / Size / New Idea)</option>
+                <option value="Bulk / Gift Order">Bulk or Gift Order (Bookmarks / Keychains / Minis)</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Piece Name &amp; Customization Details</label>
+              <textarea id="message" name="message" rows="5" placeholder="Mention the piece name, preferred color(s), size, or any custom idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Request</button>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- Studio Details, Instagram & FAQ -->
+        <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+          <div class="card">
+            <h2>Connect &amp; Order on Instagram</h2>
+            <p style="margin-top: 0.75rem;"><strong>Brand:</strong> Celestial Creates</p>
+            <p style="margin-top: 0.45rem;"><strong>Artist:</strong> Nisarg</p>
+            <p style="margin-top: 0.45rem;"><strong>Location:</strong> Rajkot, Gujarat</p>
+            <p style="margin-top: 0.45rem;"><strong>Current Drop:</strong> Halloween &amp; Controller Holders (More coming soon!)</p>
+            <p style="margin-top: 0.45rem 0 1.25rem;"><strong>Instagram:</strong> <a href="https://www.instagram.com/celestial.creates?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">@celestial.creates</a></p>
+            <a href="https://www.instagram.com/celestial.creates?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Open @celestial.creates on Instagram</a>
+          </div>
+
+          <div class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                How are pieces priced?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                Each piece is priced individually in the gallery based on its design, lighting components, material usage, and level of detailing. Reach out via the form or Instagram for custom size quotes.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Can I order directly or customize colors?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                Both! You can order any piece directly here or via @celestial.creates on Instagram, or fill out the form for custom colors and sizes.
+              </div>
+            </div>
+
+            <div class="faq-item" style="border-bottom: none;">
+              <button class="faq-question" type="button">
+                Why do 3D-printed pieces have tiny lines or textures?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                Those subtle layer lines and tactile finishes are a natural part of 3D printing—Nisarg loves those little imperfections because they make every object unique!
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="brand-name">Celestial Creates</strong>
+        <p style="margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--text-light-muted);">&copy; 2026 Celestial Creates by Nisarg • Rajkot, Gujarat. Little imperfections make it perfect.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Gallery &amp; Order</a>
+        <a href="contact.html">Customize / Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
